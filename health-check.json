@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T00:33:13.937290+00:00",
+  "checked_at": "2026-12-19T06:17:17.222847+00:00",
   "policy": {
     "rounds": 3,
     "workers": 8,
@@ -14,84 +14,18 @@
     "cloudflare": "https://www.cloudflare.com/cdn-cgi/trace"
   },
   "download_url": "https://speed.cloudflare.com/__down?bytes=262144",
-  "candidate_count": 20,
-  "passed": 2,
-  "rejected": 18,
+  "candidate_count": 16,
+  "passed": 1,
+  "rejected": 15,
   "nodes": [
     {
-      "name": "[机房] [原生IP] 保加利亚 普列文州 普列文 | SOCKS5 | 212.233.229.133:1080",
-      "server": "212.233.229.133",
+      "name": "[机房] [原生IP] 印度 哈里亚纳邦 法里达巴德 | SOCKS5 | 117.201.242.124:1080",
+      "server": "117.201.242.124",
       "port": 1080,
       "passed": false,
       "successes": 0,
       "attempts": 1,
       "samples": [
-        {
-          "target": "google",
-          "ok": false,
-          "http": 0,
-          "proxy_http": 0,
-          "seconds": 4.003,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 28,
-          "reason": "timeout"
-        }
-      ],
-      "reason": "timeout"
-    },
-    {
-      "name": "[机房] [原生IP] 保加利亚 普列文州 普列文 | SOCKS5 | 212.233.147.252:1080",
-      "server": "212.233.147.252",
-      "port": 1080,
-      "passed": false,
-      "successes": 4,
-      "attempts": 5,
-      "samples": [
-        {
-          "target": "google",
-          "ok": true,
-          "http": 204,
-          "proxy_http": 0,
-          "seconds": 2.1561,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "cloudflare",
-          "ok": true,
-          "http": 200,
-          "proxy_http": 0,
-          "seconds": 1.9316,
-          "bytes": 226,
-          "kib_per_second": 0.11,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "google",
-          "ok": true,
-          "http": 204,
-          "proxy_http": 0,
-          "seconds": 1.9065,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "cloudflare",
-          "ok": true,
-          "http": 200,
-          "proxy_http": 0,
-          "seconds": 1.0899,
-          "bytes": 231,
-          "kib_per_second": 0.21,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
         {
           "target": "google",
           "ok": false,
@@ -107,8 +41,8 @@
       "reason": "timeout"
     },
     {
-      "name": "[机房] [原生IP] 印度 哈里亚纳邦 法里达巴德 | SOCKS5 | 117.201.242.124:1080",
-      "server": "117.201.242.124",
+      "name": "[机房] [原生IP] 美国 弗吉尼亚州 阿什本 | SOCKS5 | 34.221.160.177:1080",
+      "server": "34.221.160.177",
       "port": 1080,
       "passed": false,
       "successes": 0,
@@ -119,7 +53,7 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 4.0026,
+          "seconds": 4.0025,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 28,
@@ -129,98 +63,9 @@
       "reason": "timeout"
     },
     {
-      "name": "[机房] [原生IP] 美国 弗吉尼亚州 阿什本 | SOCKS5 | 34.221.160.177:1080",
-      "server": "34.221.160.177",
-      "port": 1080,
-      "passed": true,
-      "successes": 6,
-      "attempts": 6,
-      "samples": [
-        {
-          "target": "google",
-          "ok": true,
-          "http": 204,
-          "proxy_http": 0,
-          "seconds": 0.825,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "cloudflare",
-          "ok": true,
-          "http": 200,
-          "proxy_http": 0,
-          "seconds": 0.9342,
-          "bytes": 231,
-          "kib_per_second": 0.24,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "google",
-          "ok": true,
-          "http": 204,
-          "proxy_http": 0,
-          "seconds": 0.7605,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "cloudflare",
-          "ok": true,
-          "http": 200,
-          "proxy_http": 0,
-          "seconds": 0.7647,
-          "bytes": 226,
-          "kib_per_second": 0.29,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "google",
-          "ok": true,
-          "http": 204,
-          "proxy_http": 0,
-          "seconds": 0.7874,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "cloudflare",
-          "ok": true,
-          "http": 200,
-          "proxy_http": 0,
-          "seconds": 0.7888,
-          "bytes": 231,
-          "kib_per_second": 0.29,
-          "curl_exit": 0,
-          "reason": "passed"
-        }
-      ],
-      "average_seconds": 0.8101,
-      "download": {
-        "target": "download",
-        "ok": true,
-        "http": 200,
-        "proxy_http": 0,
-        "seconds": 1.1035,
-        "bytes": 262144,
-        "kib_per_second": 232.0,
-        "curl_exit": 0,
-        "reason": "passed"
-      },
-      "reason": "passed"
-    },
-    {
-      "name": "[机房] 印度 德里 德里 | SOCKS5 | 109.122.43.247:1080",
-      "server": "109.122.43.247",
-      "port": 1080,
+      "name": "[机房] [原生IP] 越南 胡志明市 胡志明市 | SOCKS5 | 23.141.116.9:9000",
+      "server": "23.141.116.9",
+      "port": 9000,
       "passed": false,
       "successes": 0,
       "attempts": 1,
@@ -230,14 +75,14 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 0.247,
+          "seconds": 4.0025,
           "bytes": 0,
           "kib_per_second": 0.0,
-          "curl_exit": 7,
-          "reason": "proxy_or_tls_connection"
+          "curl_exit": 28,
+          "reason": "timeout"
         }
       ],
-      "reason": "proxy_or_tls_connection"
+      "reason": "timeout"
     },
     {
       "name": "[机房] [原生IP] 印度 哈里亚纳邦 法里达巴德 | HTTP | 103.70.146.71:8080",
@@ -252,7 +97,7 @@
           "ok": true,
           "http": 204,
           "proxy_http": 200,
-          "seconds": 1.567,
+          "seconds": 1.5769,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 0,
@@ -263,8 +108,8 @@
           "ok": true,
           "http": 200,
           "proxy_http": 200,
-          "seconds": 1.27,
-          "bytes": 225,
+          "seconds": 1.2836,
+          "bytes": 229,
           "kib_per_second": 0.17,
           "curl_exit": 0,
           "reason": "passed"
@@ -274,7 +119,7 @@
           "ok": true,
           "http": 204,
           "proxy_http": 200,
-          "seconds": 1.5675,
+          "seconds": 1.5338,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 0,
@@ -285,8 +130,8 @@
           "ok": true,
           "http": 200,
           "proxy_http": 200,
-          "seconds": 1.2895,
-          "bytes": 226,
+          "seconds": 1.2859,
+          "bytes": 230,
           "kib_per_second": 0.17,
           "curl_exit": 0,
           "reason": "passed"
@@ -296,7 +141,7 @@
           "ok": true,
           "http": 204,
           "proxy_http": 200,
-          "seconds": 1.3203,
+          "seconds": 1.4604,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 0,
@@ -307,22 +152,22 @@
           "ok": true,
           "http": 200,
           "proxy_http": 200,
-          "seconds": 1.2925,
-          "bytes": 226,
+          "seconds": 1.3006,
+          "bytes": 224,
           "kib_per_second": 0.17,
           "curl_exit": 0,
           "reason": "passed"
         }
       ],
-      "average_seconds": 1.3845,
+      "average_seconds": 1.4069,
       "download": {
         "target": "download",
         "ok": true,
         "http": 200,
         "proxy_http": 200,
-        "seconds": 2.0694,
+        "seconds": 3.3366,
         "bytes": 262144,
-        "kib_per_second": 123.7,
+        "kib_per_second": 76.72,
         "curl_exit": 0,
         "reason": "passed"
       },
@@ -333,22 +178,11 @@
       "server": "95.67.121.206",
       "port": 45554,
       "passed": false,
-      "successes": 1,
-      "attempts": 2,
+      "successes": 0,
+      "attempts": 1,
       "samples": [
         {
           "target": "google",
-          "ok": true,
-          "http": 204,
-          "proxy_http": 200,
-          "seconds": 3.4293,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "cloudflare",
           "ok": false,
           "http": 0,
           "proxy_http": 0,
@@ -374,7 +208,7 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 4.0025,
+          "seconds": 4.0023,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 28,
@@ -388,26 +222,15 @@
       "server": "91.199.147.224",
       "port": 3128,
       "passed": false,
-      "successes": 1,
-      "attempts": 2,
+      "successes": 0,
+      "attempts": 1,
       "samples": [
         {
           "target": "google",
-          "ok": true,
-          "http": 204,
-          "proxy_http": 200,
-          "seconds": 4.117,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 0,
-          "reason": "passed"
-        },
-        {
-          "target": "cloudflare",
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 4.0029,
+          "seconds": 4.0028,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 28,
@@ -429,7 +252,7 @@
           "ok": true,
           "http": 204,
           "proxy_http": 200,
-          "seconds": 1.3717,
+          "seconds": 2.4589,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 0,
@@ -440,7 +263,7 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 4.0023,
+          "seconds": 4.0022,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 28,
@@ -462,7 +285,7 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 4.0027,
+          "seconds": 4.0023,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 28,
@@ -472,9 +295,9 @@
       "reason": "timeout"
     },
     {
-      "name": "[机房] 立陶宛 维尔纽斯县 维尔纽斯 | HTTPS | 185.209.138.16:443",
-      "server": "185.209.138.16",
-      "port": 443,
+      "name": "[机房] [原生IP] 菲律宾 国家首都区 奎松市 | HTTP | 49.151.179.5:8082",
+      "server": "49.151.179.5",
+      "port": 8082,
       "passed": false,
       "successes": 0,
       "attempts": 1,
@@ -484,51 +307,7 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 0.3392,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 60,
-          "reason": "certificate_validation"
-        }
-      ],
-      "reason": "certificate_validation"
-    },
-    {
-      "name": "[机房] 新加坡 新加坡 新加坡 | HTTPS | 184.168.123.21:443",
-      "server": "184.168.123.21",
-      "port": 443,
-      "passed": false,
-      "successes": 0,
-      "attempts": 1,
-      "samples": [
-        {
-          "target": "google",
-          "ok": false,
-          "http": 0,
-          "proxy_http": 0,
-          "seconds": 0.5392,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 60,
-          "reason": "certificate_validation"
-        }
-      ],
-      "reason": "certificate_validation"
-    },
-    {
-      "name": "[机房] 印度 马哈拉施特拉邦 孟买 | HTTPS | 27.107.177.124:443",
-      "server": "27.107.177.124",
-      "port": 443,
-      "passed": false,
-      "successes": 0,
-      "attempts": 1,
-      "samples": [
-        {
-          "target": "google",
-          "ok": false,
-          "http": 0,
-          "proxy_http": 0,
-          "seconds": 4.0022,
+          "seconds": 4.0027,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 28,
@@ -550,7 +329,7 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 0.2733,
+          "seconds": 0.2781,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 60,
@@ -558,72 +337,6 @@
         }
       ],
       "reason": "certificate_validation"
-    },
-    {
-      "name": "[机房] 德国 黑森州 法兰克福 — 亚马逊云 Aws | HTTPS | 3.71.52.216:443",
-      "server": "3.71.52.216",
-      "port": 443,
-      "passed": false,
-      "successes": 0,
-      "attempts": 1,
-      "samples": [
-        {
-          "target": "google",
-          "ok": false,
-          "http": 0,
-          "proxy_http": 0,
-          "seconds": 4.0023,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 28,
-          "reason": "timeout"
-        }
-      ],
-      "reason": "timeout"
-    },
-    {
-      "name": "[机房] 德国 黑森州 法兰克福 — 亚马逊云 Aws | HTTPS | 3.71.203.1:443",
-      "server": "3.71.203.1",
-      "port": 443,
-      "passed": false,
-      "successes": 0,
-      "attempts": 1,
-      "samples": [
-        {
-          "target": "google",
-          "ok": false,
-          "http": 0,
-          "proxy_http": 0,
-          "seconds": 4.0016,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 28,
-          "reason": "timeout"
-        }
-      ],
-      "reason": "timeout"
-    },
-    {
-      "name": "[机房] 德国 黑森州 法兰克福 — 亚马逊云 Aws | HTTPS | 18.196.178.155:443",
-      "server": "18.196.178.155",
-      "port": 443,
-      "passed": false,
-      "successes": 0,
-      "attempts": 1,
-      "samples": [
-        {
-          "target": "google",
-          "ok": false,
-          "http": 0,
-          "proxy_http": 0,
-          "seconds": 4.0024,
-          "bytes": 0,
-          "kib_per_second": 0.0,
-          "curl_exit": 28,
-          "reason": "timeout"
-        }
-      ],
-      "reason": "timeout"
     },
     {
       "name": "[机房] 中国 台湾 台北 | HTTPS | 185.189.161.16:9443",
@@ -638,7 +351,7 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 0.3104,
+          "seconds": 0.345,
           "bytes": 0,
           "kib_per_second": 0.0,
           "curl_exit": 60,
@@ -648,8 +361,8 @@
       "reason": "certificate_validation"
     },
     {
-      "name": "[机房] 德国 黑森州 法兰克福 — 亚马逊云 Aws | HTTPS | 18.199.168.92:443",
-      "server": "18.199.168.92",
+      "name": "[机房] [原生IP] 波兰 马佐夫舍省 华沙 | HTTPS | 185.125.125.156:443",
+      "server": "185.125.125.156",
       "port": 443,
       "passed": false,
       "successes": 0,
@@ -660,17 +373,83 @@
           "ok": false,
           "http": 0,
           "proxy_http": 0,
-          "seconds": 4.0028,
+          "seconds": 0.4941,
           "bytes": 0,
           "kib_per_second": 0.0,
-          "curl_exit": 28,
-          "reason": "timeout"
+          "curl_exit": 60,
+          "reason": "certificate_validation"
         }
       ],
-      "reason": "timeout"
+      "reason": "certificate_validation"
+    },
+    {
+      "name": "[机房] [原生IP] 荷兰 林堡省 凯尔克拉德 | HTTPS | 185.219.159.50:443",
+      "server": "185.219.159.50",
+      "port": 443,
+      "passed": false,
+      "successes": 0,
+      "attempts": 1,
+      "samples": [
+        {
+          "target": "google",
+          "ok": false,
+          "http": 0,
+          "proxy_http": 0,
+          "seconds": 0.3312,
+          "bytes": 0,
+          "kib_per_second": 0.0,
+          "curl_exit": 60,
+          "reason": "certificate_validation"
+        }
+      ],
+      "reason": "certificate_validation"
+    },
+    {
+      "name": "[机房] [原生IP] 美国 佐治亚州 亚特兰大 | HTTPS | 69.161.222.88:8443",
+      "server": "69.161.222.88",
+      "port": 8443,
+      "passed": false,
+      "successes": 0,
+      "attempts": 1,
+      "samples": [
+        {
+          "target": "google",
+          "ok": false,
+          "http": 0,
+          "proxy_http": 0,
+          "seconds": 0.1282,
+          "bytes": 0,
+          "kib_per_second": 0.0,
+          "curl_exit": 60,
+          "reason": "certificate_validation"
+        }
+      ],
+      "reason": "certificate_validation"
+    },
+    {
+      "name": "[机房] [原生IP] 荷兰 弗莱福兰省 德龙滕 | HTTPS | 5.255.120.238:443",
+      "server": "5.255.120.238",
+      "port": 443,
+      "passed": false,
+      "successes": 0,
+      "attempts": 1,
+      "samples": [
+        {
+          "target": "google",
+          "ok": false,
+          "http": 0,
+          "proxy_http": 0,
+          "seconds": 0.2554,
+          "bytes": 0,
+          "kib_per_second": 0.0,
+          "curl_exit": 60,
+          "reason": "certificate_validation"
+        }
+      ],
+      "reason": "certificate_validation"
     }
   ],
   "status": "passed",
   "source_records": 30,
-  "invalid_or_duplicate": 10
+  "invalid_or_duplicate": 14
 }
